@@ -1,5 +1,4 @@
 # 複数の訳語がある単語
-
 |                en                |                                                                                 ja                                                                                 |
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Baltic                           | バルト, バルト語派                                                                                                                                                 |
@@ -7,8 +6,7 @@
 | Gregorian                        | グレゴリオ, グレゴリオ暦                                                                                                                                           |
 | Unicode                          | Unicode, ユニコード                                                                                                                                                |
 | Unicode escape                   | Unicodeエスケープ, ユニコードエスケープ                                                                                                                            |
-| WAL block size                   | WALブロック容量, WALブロックサイズ                                                                                                                                 |
-| WAL segment size                 | WALセグメントサイズ, WALセグメント容量                                                                                                                             |
+| WAL block size                   | WALブロックサイズ, WALブロック容量                                                                                                                                 |
 | abort                            | アボート, 中断                                                                                                                                                     |
 | abstract                         | アブストラクト, 理論                                                                                                                                               |
 | accents                          | アクセント, 訛り                                                                                                                                                   |
@@ -17,9 +15,6 @@
 | allocation                       | アロケーション, 割り当て                                                                                                                                           |
 | approach                         | アプローチ, 方法                                                                                                                                                   |
 | archive directory                | アーカイブ・ディレクトリ, アーカイブディレクトリ                                                                                                                   |
-| archive library                  | アーカイブ・ライブラリ, アーカイブライブラリ                                                                                                                       |
-| archive module                   | アーカイブ・モジュール, アーカイブモジュール                                                                                                                       |
-| archive module callback          | アーカイブ・モジュール・コールバック, アーカイブモジュールコールバック                                                                                             |
 | array                            | アレイ, 配列                                                                                                                                                       |
 | assertion                        | アサーション, アサート                                                                                                                                             |
 | atomic                           | アトミック, 原子                                                                                                                                                   |
@@ -37,7 +32,7 @@
 | boolean value                    | ブール値, 論理値                                                                                                                                                   |
 | bound                            | バインドされて, バウンド, 境界                                                                                                                                     |
 | box                              | ボックス, 矩形                                                                                                                                                     |
-| built-in                         | ビルトイン, 組み込み, 組み込まれ                                                                                                                                   |
+| built-in                         | ビルトイン, 組み込まれ, 組み込み                                                                                                                                   |
 | business rules                   | ビジネス・ルール, ビジネスルール                                                                                                                                   |
 | call                             | コール, 呼び出し                                                                                                                                                   |
 | carriage return                  | キャリッジ・リターン, 復帰                                                                                                                                         |
@@ -48,26 +43,22 @@
 | client and server                | クライアント・サーバ, クライアントサーバ                                                                                                                           |
 | collation                        | 照合順, 照合順序                                                                                                                                                   |
 | column                           | カラム, 列                                                                                                                                                         |
-| column alias                     | カラム別名, 列別名                                                                                                                                                 |
 | comma                            | カンマ, コンマ                                                                                                                                                     |
 | compiler option                  | コンパイラオプション, コンパイルオプション                                                                                                                         |
 | concept                          | コンセプト, 概念                                                                                                                                                   |
 | connection                       | コネクション, 接続                                                                                                                                                 |
-| connection-pooling software      | コネクションプールソフトウェア, 接続プールソフトウェア                                                                                                             |
 | constraint exclusion             | 制約による除外, 制約除外, 制約排除                                                                                                                                 |
 | constructor                      | コンストラクタ, 生成子                                                                                                                                             |
 | containment                      | 包含, 包含演算子                                                                                                                                                   |
 | content                          | コンテンツ, コンテント                                                                                                                                             |
-| continuous archiving             | 継続的アーカイビング, 継続的アーカイブ, 継続的なアーカイブ                                                                                                         |
+| continuous archiving             | 継続的なアーカイブ, 継続的アーカイビング, 継続的アーカイブ                                                                                                         |
 | copy-on-write                    | copy-on-write, コピーオンライト                                                                                                                                    |
 | current                          | カレント, 現在                                                                                                                                                     |
-| custom archive module            | カスタム・アーカイブ・モジュール, カスタムアーカイブモジュール                                                                                                     |
 | custom plan                      | カスタムプラン, 独自の計画                                                                                                                                         |
 | data type                        | データタイプ, データ型                                                                                                                                             |
 | database activity                | データベースアクティビティ, データベース活動状況                                                                                                                   |
 | database cluster                 | データベース・クラスタ, データベースクラスタ                                                                                                                       |
 | deferrable                       | deferrable, 遅延可能な                                                                                                                                             |
-| delimiter                        | デリミタ, 区切り文字                                                                                                                                               |
 | direct                           | ダイレクト, 直接                                                                                                                                                   |
 | dirty                            | ダーティ, 変更済み                                                                                                                                                 |
 | dirty data pages                 | ダーティデータページ, ダーティページデータ                                                                                                                         |
@@ -78,7 +69,7 @@
 | documentation                    | ドキュメンテーション, 文書                                                                                                                                         |
 | entity                           | エンティティ, 実体                                                                                                                                                 |
 | expanded                         | 拡張, 展開, 展開された                                                                                                                                             |
-| extension                        | extension, 拡張, 延長                                                                                                                                              |
+| extension                        | extension, 延長, 拡張                                                                                                                                              |
 | extensions                       | エクステンション, 拡張                                                                                                                                             |
 | family                           | ファミリ, ファミリー                                                                                                                                               |
 | fast-path                        | ファストパス, 近道                                                                                                                                                 |
@@ -88,15 +79,13 @@
 | first                            | ファースト, 最初                                                                                                                                                   |
 | format                           | フォーマット, 書式                                                                                                                                                 |
 | full text search                 | 全文テキスト検索, 全文検索                                                                                                                                         |
-| function                         | ファンクション, 関数                                                                                                                                               |
-| garbage data                     | ごみデータ, ガベージデータ, ゴミデータ                                                                                                                             |
+| garbage data                     | ごみデータ, ガベージデータ                                                                                                                                         |
 | greater than                     | より大きい, 大なり                                                                                                                                                 |
 | greedy                           | 最短マッチを行わない（欲張り型）, 欲張り                                                                                                                           |
 | grouping                         | グルーピング, グループ化                                                                                                                                           |
 | handshake                        | ハンドシェーク, ハンドシェイク                                                                                                                                     |
 | hash join                        | ハッシュジョイン, ハッシュ結合                                                                                                                                     |
 | heuristic                        | ヒューリスティック, 発見的手法                                                                                                                                     |
-| histogram                        | ヒストグラム, 度数分布                                                                                                                                             |
 | hot standby                      | ホット・スタンバイ, ホットスタンバイ                                                                                                                               |
 | idea                             | アイデア, アイディア                                                                                                                                               |
 | image                            | イメージ, 画像                                                                                                                                                     |
@@ -105,17 +94,13 @@
 | indicator                        | インジケータ, 指示子                                                                                                                                               |
 | individuals                      | 群, 個体                                                                                                                                                           |
 | installation                     | インストール, インストレーション                                                                                                                                   |
-| installation tree                | インストールツリー, インストレーションツリー                                                                                                                       |
 | interval                         | インターバル, 間隔                                                                                                                                                 |
 | item                             | アイテム, 項目                                                                                                                                                     |
 | label                            | label, ラベル                                                                                                                                                      |
-| lexer                            | レクサ, 字句解析                                                                                                                                                   |
-| lexical                          | レキシカル, 語彙                                                                                                                                                   |
 | line feed                        | 改行コード, 改行文字                                                                                                                                               |
 | listen                           | リッスン, 監視する                                                                                                                                                 |
 | load balancing                   | ロードバランシング, 負荷分散                                                                                                                                       |
 | locale provider                  | ロケール・プロバイダ, ロケールプロバイダ                                                                                                                           |
-| localization                     | ローカライゼーション, 多言語対応                                                                                                                                   |
 | logging collector                | ロギングコレクタ, ログ収集機構                                                                                                                                     |
 | logical                          | ロジカル, 論理                                                                                                                                                     |
 | logical decoding                 | ロジカルデコーディング, 論理デコード                                                                                                                               |
@@ -123,7 +108,6 @@
 | logical replication              | ロジカルレプリケーション, 論理レプリケーション, 論理的レプリケーション                                                                                             |
 | logical replication slot         | ロジカルレプリケーションスロット, 論理レプリケーションスロット                                                                                                     |
 | lossy                            | 損失がある, 非可逆                                                                                                                                                 |
-| main data directory              | メイン・データ・ディレクトリ, メインデータディレクトリ                                                                                                             |
 | main fork                        | メインフォーク, 主フォーク                                                                                                                                         |
 | mapping                          | マッピング, 写像                                                                                                                                                   |
 | materialize                      | materialize, マテリアライズ                                                                                                                                        |
@@ -149,7 +133,6 @@
 | path engine                      | path engine, パスエンジン                                                                                                                                          |
 | pattern matching                 | パターンマッチ, パターンマッチング                                                                                                                                 |
 | peer                             | ピア, 同等な                                                                                                                                                       |
-| peer authentication              | peer認証, ピア認証                                                                                                                                                 |
 | peer groups                      | ピアのグループ, ピアグループ                                                                                                                                       |
 | percentile                       | パーセンタイル, 百分位数                                                                                                                                           |
 | performance                      | パフォーマンス, 性能                                                                                                                                               |
@@ -166,7 +149,7 @@
 | preferred types                  | 型カテゴリ, 優先される型                                                                                                                                           |
 | prefix                           | プレフィックス, 接頭辞                                                                                                                                             |
 | prepared statement               | プリペアドステートメント, 準備済みの文                                                                                                                             |
-| prepared transaction             | プリペアドトランザクション, 準備済みのトランザクション, 準備されたトランザクション, 準備済トランザクション, プリペアドのトランザクション, 準備したトランザクション |
+| prepared transaction             | プリペアドのトランザクション, プリペアドトランザクション, 準備されたトランザクション, 準備したトランザクション, 準備済みのトランザクション, 準備済トランザクション |
 | preprocess                       | プリプロセス, 前処理                                                                                                                                               |
 | private key                      | プライベートキー, 秘密鍵                                                                                                                                           |
 | projection                       | プロジェクション, 射影                                                                                                                                             |
@@ -175,14 +158,12 @@
 | query optimizer                  | クエリオプティマイザ, 問い合わせオプティマイザ                                                                                                                     |
 | query plan                       | クエリプラン, 問い合わせ計画                                                                                                                                       |
 | quoted identifier                | 引用符で囲まれた識別子, 引用符付き識別子                                                                                                                           |
-| read-only transaction            | 読み取りのみトランザクション, 読み取り専用トランザクション                                                                                                         |
 | rectangle                        | 矩形, 長方形                                                                                                                                                       |
 | reference page                   | マニュアルページ, リファレンスページ                                                                                                                               |
 | relational                       | リレーショナル, 関係                                                                                                                                               |
 | relationship                     | リレーション, 関連                                                                                                                                                 |
 | request                          | リクエスト, 要求                                                                                                                                                   |
 | response                         | レスポンス, 回答                                                                                                                                                   |
-| restartpoints                    | リスタートポイント, 再開始点                                                                                                                                       |
 | restriction                      | 制限, 制約                                                                                                                                                         |
 | return                           | リターン, 結果                                                                                                                                                     |
 | root directory                   | トップディレクトリ, ルートディレクトリ                                                                                                                             |
@@ -199,7 +180,6 @@
 | semantics                        | セマンティクス, 意味                                                                                                                                               |
 | separator                        | セパレータ, 区切り文字                                                                                                                                             |
 | sequential scan                  | シーケンシャルスキャン, シーケンシャル走査, 順スキャン, 順次スキャン, 逐次スキャン                                                                                 |
-| server log                       | サーバ・ログ, サーバログ                                                                                                                                           |
 | sharp                            | シャープ, シャープ記号                                                                                                                                             |
 | shell command                    | シェル・コマンド, シェルコマンド                                                                                                                                   |
 | single quote                     | シングルクォート, 単一引用符                                                                                                                                       |
@@ -222,27 +202,21 @@
 | summary                          | サマリ, 要約                                                                                                                                                       |
 | table                            | テーブル, 表                                                                                                                                                       |
 | table data                       | テーブル・データ, テーブルデータ                                                                                                                                   |
-| tablespace                       | テーブルスペース, テーブル空間                                                                                                                                     |
-| tarball                          | tarball, tarボール                                                                                                                                                 |
-| text search                      | テキストサーチ, テキスト検索                                                                                                                                       |
 | time zone                        | タイムゾーン, 時間帯                                                                                                                                               |
 | tips                             | コツ, ヒント                                                                                                                                                       |
 | toast table                      | TOASTテーブル, トーストテーブル                                                                                                                                    |
 | trace                            | トレース, 追跡                                                                                                                                                     |
 | transformation process           | 書き換えプロセス, 変換プロセス                                                                                                                                     |
-| trusted                          | trusted, 信頼, 信用                                                                                                                                                |
-| two-phase commit                 | 二相コミット, 2相コミット                                                                                                                                          |
+| trusted                          | trusted, 信用, 信頼                                                                                                                                                |
+| two-phase commit                 | 2相コミット, 二相コミット                                                                                                                                          |
 | type                             | タイプ, 型, 種                                                                                                                                                     |
-| typo                             | タイプミス, タイポ                                                                                                                                                 |
-| unbound                          | アンバウンド, バインドされていない                                                                                                                                 |
 | union                            | ユニオン, 和                                                                                                                                                       |
 | unique index                     | ユニークインデックス, 一意インデックス                                                                                                                             |
 | update                           | アップデート, 更新                                                                                                                                                 |
-| validator                        | バリデータ, 有効性検証関数                                                                                                                                         |
 | vector                           | ベクタ, ベクトル                                                                                                                                                   |
 | visible                          | 可視, 見える                                                                                                                                                       |
 | weak                             | weak, 弱めの                                                                                                                                                       |
-| weight                           | ウェイト, 重み                                                                                                                                                     |
 | working table                    | ワーキング・テーブル, 作業テーブル                                                                                                                                 |
 | write-ahead log                  | ログ先行書き込み, 先行書き込みログ                                                                                                                                 |
 | write-through                    | write-through, ライトスルー                                                                                                                                        |
+
