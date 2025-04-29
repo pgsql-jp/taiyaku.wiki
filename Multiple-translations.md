@@ -31,7 +31,6 @@
 | anti-wraparound                  | ラップアラウンド防止, 周回対策, 周回防止                                                                                                                           |
 | append                           | アペンド, 追加                                                                                                                                                     |
 | approach                         | アプローチ, 方法                                                                                                                                                   |
-| archive directory                | アーカイブ・ディレクトリ, アーカイブディレクトリ                                                                                                                   |
 | archiving                        | アーカイビング, アーカイブ                                                                                                                                         |
 | array                            | アレイ, 配列                                                                                                                                                       |
 | assertion                        | アサーション, アサート                                                                                                                                             |
@@ -42,8 +41,6 @@
 | background                       | バックグラウンド, 背景                                                                                                                                             |
 | background process               | バックグラウンドプロセス, バックグラウンド処理                                                                                                                     |
 | backspace                        | バックスペース, 後退                                                                                                                                               |
-| backup target                    | バックアップ・ターゲット, バックアップターゲット                                                                                                                   |
-| base backup                      | ベース・バックアップ, ベースバックアップ                                                                                                                           |
 | base table                       | ベーステーブル, 基本テーブル                                                                                                                                       |
 | best                             | ベスト, 最適                                                                                                                                                       |
 | binary string                    | バイナリ文字列, バイナリ列                                                                                                                                         |
@@ -67,7 +64,6 @@
 | build system                     | ビルドシステム, 構築システム                                                                                                                                       |
 | built-in                         | ビルトイン, 組み込まれ, 組み込み                                                                                                                                   |
 | bulk                             | バルク, 大量                                                                                                                                                       |
-| business rules                   | ビジネス・ルール, ビジネスルール                                                                                                                                   |
 | byte order                       | バイトオーダ, バイト順                                                                                                                                             |
 | cache entry                      | キャッシュエントリ, キャッシュ項目                                                                                                                                 |
 | call                             | コール, 呼び出し                                                                                                                                                   |
@@ -147,7 +143,6 @@
 | handshake                        | ハンドシェーク, ハンドシェイク                                                                                                                                     |
 | hash join                        | ハッシュジョイン, ハッシュ結合                                                                                                                                     |
 | heuristic                        | ヒューリスティック, 発見的手法                                                                                                                                     |
-| hot standby                      | ホット・スタンバイ, ホットスタンバイ                                                                                                                               |
 | idea                             | アイデア, アイディア                                                                                                                                               |
 | image                            | イメージ, 画像                                                                                                                                                     |
 | immediate shutdown               | 即時シャットダウン, 即時停止                                                                                                                                       |
@@ -161,7 +156,6 @@
 | line feed                        | 改行コード, 改行文字                                                                                                                                               |
 | listen                           | リッスン, 監視する                                                                                                                                                 |
 | load balancing                   | ロードバランシング, 負荷分散                                                                                                                                       |
-| locale provider                  | ロケール・プロバイダ, ロケールプロバイダ                                                                                                                           |
 | logging collector                | ロギングコレクタ, ログ収集機構                                                                                                                                     |
 | logical                          | ロジカル, 論理                                                                                                                                                     |
 | logical decoding                 | ロジカルデコーディング, 論理デコード                                                                                                                               |
@@ -175,7 +169,6 @@
 | mechanism                        | メカニズム, 機構                                                                                                                                                   |
 | median                           | メジアン, 中央値                                                                                                                                                   |
 | membership                       | メンバシップ, メンバ資格                                                                                                                                           |
-| message text                     | メッセージ・テキスト, メッセージテキスト                                                                                                                           |
 | mode                             | モード, 最頻値                                                                                                                                                     |
 | multiversion concurrency control | 多版型同時実行制御, 多版同時実行制御                                                                                                                               |
 | named                            | 記名的, 名前付け                                                                                                                                                   |
@@ -241,7 +234,6 @@
 | semantics                        | セマンティクス, 意味                                                                                                                                               |
 | separator                        | セパレータ, 区切り文字                                                                                                                                             |
 | sharp                            | シャープ, シャープ記号                                                                                                                                             |
-| shell command                    | シェル・コマンド, シェルコマンド                                                                                                                                   |
 | single quote                     | シングルクォート, 単一引用符                                                                                                                                       |
 | sleep                            | スリープ, 休止                                                                                                                                                     |
 | snapshot                         | snapshot, スナップショット                                                                                                                                         |
@@ -260,7 +252,6 @@
 | suffix                           | サフィックス, 接尾辞                                                                                                                                               |
 | summary                          | サマリ, 要約                                                                                                                                                       |
 | table                            | テーブル, 表                                                                                                                                                       |
-| table data                       | テーブル・データ, テーブルデータ                                                                                                                                   |
 | time zone                        | タイムゾーン, 時間帯                                                                                                                                               |
 | tips                             | コツ, ヒント                                                                                                                                                       |
 | toast table                      | TOASTテーブル, トーストテーブル                                                                                                                                    |
@@ -280,7 +271,6 @@
 | weak                             | weak, 弱い                                                                                                                                                         |
 | web server                       | Webサーバ, ウェブサーバ                                                                                                                                            |
 | website                          | Webサイト, ウェブサイト                                                                                                                                            |
-| wired                            | , ワイアード                                                                                                                                                       |
 | word                             | ワード, 単語                                                                                                                                                       |
 | worker                           | ワーカー, 作業用                                                                                                                                                   |
 | working table                    | ワーキング・テーブル, 作業テーブル                                                                                                                                 |
