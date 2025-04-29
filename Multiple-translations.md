@@ -157,10 +157,6 @@
 | load balancing                   | ロードバランシング, 負荷分散                                                                                                                                       |
 | logging collector                | ロギングコレクタ, ログ収集機構                                                                                                                                     |
 | logical                          | ロジカル, 論理                                                                                                                                                     |
-| logical decoding                 | ロジカルデコーディング, 論理デコード                                                                                                                               |
-| logical decoding interface       | ロジカルデコーディングインタフェース, 論理デコードインタフェース                                                                                                   |
-| logical replication              | ロジカルレプリケーション, 論理レプリケーション, 論理的レプリケーション                                                                                             |
-| logical replication slot         | ロジカルレプリケーションスロット, 論理レプリケーションスロット                                                                                                     |
 | lossy                            | 損失がある, 非可逆                                                                                                                                                 |
 | main fork                        | メインフォーク, 主フォーク                                                                                                                                         |
 | mapping                          | マッピング, 写像                                                                                                                                                   |
@@ -211,8 +207,7 @@
 | query optimizer                  | クエリオプティマイザ, 問い合わせオプティマイザ                                                                                                                     |
 | query plan                       | クエリプラン, 問い合わせ計画                                                                                                                                       |
 | quoted identifier                | 引用符で囲まれた識別子, 引用符付き識別子                                                                                                                           |
-| rectangle                        | 矩形, 長方形                                                                                                                                                       |
-| reference page                   | マニュアルページ, リファレンスページ                                                                                                                               |
+| rectangular                        | 矩形, 長方形                                                                                                                                                       |
 | relational                       | リレーショナル, 関係                                                                                                                                               |
 | relationship                     | リレーション, 関連                                                                                                                                                 |
 | request                          | リクエスト, 要求                                                                                                                                                   |
